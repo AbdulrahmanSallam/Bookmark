@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="save all favourite websites here" />
+    <title>Bookmarker</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="./assets/images/books_tags_labels_book_mark_banner_tag_label_bookmark_icon_210817.ico"
+    />
+    <link rel="stylesheet" href="./dist/styles/all.min.css" />
+    <link rel="stylesheet" href="./dist/styles/bootstrap.min.css" />
+    <link rel="stylesheet" href="./dist/styles/style.css" />
+  </head>
+
+  <body>
+    <main class="p-1">
+      <div class="container">
+        <header>
+          <h1>Bookmarker</h1>
+          <div class="h-animation"></div>
+        </header>
+        <section id="form">
+          <div class="form">
+            <h2 class="text-center fw-bold">
+              <i class="fa-solid fa-bookmark"></i>Bookmark your favorite sites<i
+                class="fa-solid fa-bookmark"
+              ></i>
+            </h2>
+            <div class="mb-3">
+              <label for="name"
+                ><i class="fas fa-book-bookmark"></i>Site Name:</label
+              ><input
+                type="text"
+                id="name"
+                placeholder="Bookmarker Name"
+                required
+                class="form-control mb-2"
+              />
+              <p id="nameErr" class="alert alert-danger d-none">
+                [A-Z][a-z][0-9] 3 to 12 Characters
+              </p>
+              <p id="nameRepeat" class="alert alert-danger d-none">
+                Name already exist
+              </p>
+            </div>
+            <div class="mb-3">
+              <label for="url"><i class="fas fa-link"></i>Site URL:</label
+              ><input
+                type="url"
+                id="url"
+                placeholder="Website URL"
+                required
+                class="form-control mb-2"
+              />
+              <p id="urlErr" class="alert alert-danger d-none">Invalid URL</p>
+            </div>
+            <button class="btn" id="submitBtn">Submit</button
+            ><button class="btn d-none" id="updateBtn">Update</button>
+          </div>
+        </section>
+        <div>
+          <div class="mb-3 w-75 m-auto">
+            <input
+              type="search"
+              class="form-control"
+              id="searchInput"
+              placeholder="Search..."
+            />
+          </div>
+          <table class="table text-center">
+            <thead>
+              <tr>
+                <th>Index</th>
+                <th>Website Name</th>
+                <th>Visit</th>
+                <th>Update</th>
+                <th>Delete</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+    <script src="./dist/scripts/index.js" type="module"></script>
+  </body>
+</html>
